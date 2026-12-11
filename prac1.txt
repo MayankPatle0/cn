@@ -1,0 +1,8 @@
+ping google.com
+ipconfig
+tracert [option] [targetName]
+getmac
+hostname
+arp -a
+route print
+nslookup google.com
